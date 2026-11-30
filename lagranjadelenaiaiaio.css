@@ -7,6 +7,12 @@
   display:block;
   clear:both;
 }
+
+.cm-granja br{
+  display:none !important;
+ 
+}
+
 .cm-granja .cm-gallinero,
 .cm-granja .cm-granero,
 .cm-granja .cm-perrera{
