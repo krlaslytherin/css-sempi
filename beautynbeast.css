@@ -1,0 +1,166 @@
+.mea-culpa-regular {
+  font-family: "Mea Culpa", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cm-beautynbeast{
+  position:relative;
+  max-width:750px;
+  margin:0 auto;
+  padding-bottom:1px;
+  overflow:hidden;
+}
+  .cm-beautynbeast br{
+  display: none !important;
+}
+/* Cortinas (encima de la foto, no bloquean el mouse) */
+.cm-beautynbeast::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:0;
+  padding-bottom:96.5%;
+  background:url(https://i.imgur.com/P9OckoR.png) no-repeat center top;
+  background-size:100% 100%;
+  pointer-events:none;
+  z-index:4;
+}
+/* Imagen */
+.cm-beautynbeast-foto{
+  position:relative;
+  display:block;
+  height:0;
+  margin:0 11%;
+  padding-bottom:58%;
+  background:#000;
+  overflow:hidden;
+  z-index:2;
+}
+.cm-beautynbeast-foto img{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+/* Rosa al pasar el mouse */
+.cm-beautynbeast-rosa{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,.45);
+  text-align:center;
+  font-size:64px;
+  line-height:1;
+  color:var(--cm-beautynbeast-1);
+  text-shadow:0 0 12px var(--cm-beautynbeast-2);
+  opacity:0;
+  transition:opacity .35s ease;
+  z-index:3;
+}
+.cm-beautynbeast-rosa i{
+  position:absolute;
+  top:0;
+  right:0;
+  bottom:0;
+  left:0;
+  margin:auto;
+  width:1em;
+  height:1em;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transform:scale(.6);
+  transition:transform .35s ease;
+}
+.cm-beautynbeast-foto:hover .cm-beautynbeast-rosa{opacity:1}
+.cm-beautynbeast-foto:hover .cm-beautynbeast-rosa i{transform:scale(1)}
+/* Audio */
+.cm-beautynbeast-audio{
+  position:relative;
+  margin:0 16.5%;
+  padding:2px 0;
+  z-index:1;
+}
+/* Título */
+.cm-beautynbeast-titulo{
+  margin:8px 10% 0;
+  text-align:center;
+  font:56px/1.2 "Mea Culpa",cursive;
+  color:var(--cm-beautynbeast-1);
+}
+/* Adorno del título */
+.cm-beautynbeast-adorno{
+  width:38%;
+  height:0;
+  margin:6px auto 30px;
+  padding-bottom:7.8%;
+  background:url(https://i.imgur.com/76ETti6.png) no-repeat center;
+  background-size:100% 100%;
+}
+/* Texto */
+.cm-beautynbeast-texto{
+  padding:0 20%;
+  text-align:justify;
+  line-height:1.5;
+}
+  .cm-beautynbeast-texto br{
+  display: block !important;
+}
+.cm-beautynbeast-texto b,
+.cm-beautynbeast-texto i{color:var(--cm-beautynbeast-1)}
+/* Pie */
+.cm-beautynbeast-pie{
+  position:relative;
+  height:0;
+  margin-top:30px;
+  padding-bottom:13%;
+  background:url(https://i.imgur.com/58Tsufk.png) no-repeat center bottom;
+  background-size:15% auto;
+}
+.cm-beautynbeast-pie::before,
+.cm-beautynbeast-pie::after{
+  content:"";
+  position:absolute;
+  bottom:1%;
+  width:7.3%;
+  height:0;
+  padding-bottom:8.4%;
+  background:url(https://i.imgur.com/7ES4Au0.png) no-repeat center;
+  background-size:100% 100%;
+}
+.cm-beautynbeast-pie::before{left:2%}
+.cm-beautynbeast-pie::after{right:2%;transform:scaleX(-1)}
+.cm-beautynbeast-pie span{
+  position:absolute;
+  bottom:28%;
+  font-size:12px;
+}
+.cm-beautynbeast-fecha{left:14%}
+.cm-beautynbeast-quien{right:14%;text-align:right}
+
+
+ .signature-catta {
+  margin-top: 5px;
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+  width: 100%;
+  padding: 15px 0;
+}
+
+.signature-catta a {
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.signature-catta a:hover {
+  color: #666;
+}
